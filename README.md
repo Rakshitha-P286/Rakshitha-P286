@@ -36,11 +36,10 @@ I enjoy learning new technologies, building impactful projects, and exploring in
 
 ![Rakshitha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rakshitha-P286&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshitha-P286&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshitha-P286&layout=compact&theme=tokyonight)](https://github-readme-stats.vercel.app/api?username=Rakshitha-P286&show_icons=true)
 
 ## 📫 Connect With Me
 
-## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rakshitha%20P%20Reddy-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rakshitha-p-reddy-b350b6333/)
 
