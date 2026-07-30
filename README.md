@@ -32,11 +32,6 @@ I enjoy learning new technologies, building impactful projects, and exploring in
 * Explore Entrepreneurship and Startups
 * Create technology that makes a positive impact
 
-## 📊 GitHub Stats
-
-![Rakshitha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rakshitha-P286&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshitha-P286&layout=compact&theme=tokyonight)](https://github-readme-stats.vercel.app/api?username=Rakshitha-P286&show_icons=true)
 
 ## 📫 Connect With Me
 
