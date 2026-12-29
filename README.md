@@ -1,44 +1,97 @@
-# Hi there 👋, I'm Rakshitha
+# Hey there! 👋 I'm Rakshitha
 
-🎓 B.Tech Student
+### Aspiring AI Engineer | Python Developer | Open-Source Enthusiast
 
-🚀 Passionate about Artificial Intelligence, Full-Stack Development, Cloud Computing, and Open Source.
+I'm a Computer Science Engineering student passionate about building technology that solves real-world problems.
 
-I enjoy learning new technologies, building impactful projects, and exploring innovative ideas that solve real-world problems.
+I enjoy exploring Artificial Intelligence, developing software applications, and turning ideas into practical products.
 
-## 🌱 Currently Learning
+Currently focused on strengthening my programming fundamentals, building AI-powered applications, and contributing to open-source communities.
 
-* AI & Machine Learning
-* LLM Applications and AI Agents
-* Full-Stack Development
-* Cloud Computing
-* Open Source Contributions
+---
 
-## 💻 Tech Stack
+### 🚀 What I'm Working On
 
-* Python
-* JavaScript
-* HTML & CSS
-* Git & GitHub
-* SQL
-* React (Learning)
-* Cloud Technologies (Learning)
+- 🤖 Exploring AI Engineering, Machine Learning and LLM applications.
+- 🐍 Strengthening Python and problem-solving skills.
+- 🧠 Learning RAG systems and AI agents.
+- ☁️ Exploring Cloud Computing and deployment.
+- 🌍 Preparing for open-source contributions and GSoC 2027.
+- 💡 Exploring entrepreneurial ideas and building practical products.
 
-## 🎯 Goals
+---
 
-* Contribute to Open Source
-* Build AI-powered applications
-* Strengthen Full-Stack Development skills
-* Explore Entrepreneurship and Startups
-* Create technology that makes a positive impact
+### 🛠️ Tech Stack
 
+**Languages**
 
-## 📫 Connect With Me
+Python · Java · JavaScript · SQL
 
+**Web Development**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rakshitha%20P%20Reddy-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rakshitha-p-reddy-b350b6333/)
+HTML · CSS · React · Node.js
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-success?style=for-the-badge&logo=google-chrome)](https://my-portfolio-website-opal-five.vercel.app/)
+**AI & Data**
 
-⭐ Always learning, building, and growing.
+Machine Learning · Streamlit · Pandas · NumPy · LLM Applications
+
+**Tools & Platforms**
+
+Git · GitHub · VS Code · Firebase · Neo4j
+
+**Cloud**
+
+Microsoft Azure · AWS (Learning)
+
+---
+
+### 💻 Featured Projects
+
+**🏥 HospiFinder AI**
+
+An AI-powered healthcare discovery and emergency assistance application.
+
+- Hospital discovery and filtering.
+- Multilingual user experience.
+- Healthcare-focused assistance.
+
+[View Repository](https://github.com/Rakshitha-P286/HospiFinder-AI-Emergency-AI-assistant)
+
+**📄 AI Resume Analyzer & Career Navigator**
+
+A resume analysis and career exploration project using Python, Streamlit and Neo4j.
+
+- Resume skill extraction.
+- Career-role matching.
+- Knowledge graph exploration.
+
+[View Repository](https://github.com/Rakshitha-P286/resumeanalyser)
+
+---
+
+### 🌱 Open Source Journey
+
+Currently preparing for **Google Summer of Code 2027**.
+
+My focus areas:
+
+- Understanding real-world codebases.
+- Learning collaborative development with Git and GitHub.
+- Writing clean, maintainable code.
+- Making meaningful open-source contributions.
+
+---
+
+### 🎯 My Philosophy
+
+> Learn continuously. Build consistently. Solve meaningful problems.
+
+I'm always open to learning, collaborating, and building something impactful.
+
+---
+
+### 📫 Connect With Me
+
+- 🌐 Portfolio: [My Portfolio](https://my-portfolio-website-opal-five.vercel.app/)
+- 💻 GitHub: [@Rakshitha-P286](https://github.com/Rakshitha-P286)
 
