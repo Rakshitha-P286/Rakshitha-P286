@@ -15,33 +15,29 @@ Currently focused on strengthening my programming fundamentals, building AI-powe
 - 🤖 Exploring AI Engineering, Machine Learning and LLM applications.
 - 🐍 Strengthening Python and problem-solving skills.
 - 🧠 Learning RAG systems and AI agents.
-- ☁️ Exploring Cloud Computing and deployment.
+- ☁️ Exploring cloud computing and deployment.
 - 🌍 Preparing for open-source contributions and GSoC 2027.
 - 💡 Exploring entrepreneurial ideas and building practical products.
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Technologies I've Used
 
-**Languages**
+**Programming & Web Fundamentals**
 
-Python · Java · JavaScript · SQL
+Python · JavaScript · SQL · HTML · CSS
 
-**Web Development**
+**Frameworks, Platforms & Data Tools**
 
-HTML · CSS · React · Node.js
-
-**AI & Data**
-
-Machine Learning · Streamlit · Pandas · NumPy · LLM Applications
-
-**Tools & Platforms**
-
-Git · GitHub · VS Code · Firebase · Neo4j
+Streamlit · Firebase · Neo4j
 
 **Cloud**
 
-Microsoft Azure · AWS (Learning)
+AWS
+
+**Developer Tools**
+
+Git · GitHub
 
 ---
 
@@ -49,7 +45,7 @@ Microsoft Azure · AWS (Learning)
 
 **🏥 HospiFinder AI**
 
-An AI-powered healthcare discovery and emergency assistance application.
+A healthcare discovery and emergency assistance application.
 
 - Hospital discovery and filtering.
 - Multilingual user experience.
@@ -94,5 +90,4 @@ I'm always open to learning, collaborating, and building something impactful.
 
 - 🌐 Portfolio: [My Portfolio](https://my-portfolio-website-opal-five.vercel.app/)
 - 💻 GitHub: [@Rakshitha-P286](https://github.com/Rakshitha-P286)
-- 💼 Linkedin: [Rakshitha P Reddy](https://www.linkedin.com/in/rakshitha-p-reddy-b350b6333/)
-
+- 💼 LinkedIn: [Rakshitha P Reddy](https://www.linkedin.com/in/rakshitha-p-reddy-b350b6333/)
