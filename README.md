@@ -94,4 +94,5 @@ I'm always open to learning, collaborating, and building something impactful.
 
 - 🌐 Portfolio: [My Portfolio](https://my-portfolio-website-opal-five.vercel.app/)
 - 💻 GitHub: [@Rakshitha-P286](https://github.com/Rakshitha-P286)
+- 💼 Linkedin: [Rakshitha P Reddy](https://www.linkedin.com/in/rakshitha-p-reddy-b350b6333/)
 
