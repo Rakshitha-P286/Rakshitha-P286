@@ -53,7 +53,7 @@ Building practical software and exploring AI systems that solve real-world probl
 **Databases, Cloud & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,neo4j,aws,azure,gcp,vercel,git,github,docker,vscode,postman" alt="MySQL, MongoDB, Neo4j, AWS, Azure, Google Cloud, Vercel, Git, GitHub, Docker, VS Code and Postman" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,neo4j,aws,azure,gcp,vercel,git,github,docker,vscode,postman" alt="MySQL, MongoDB, AWS, Azure, Google Cloud, Vercel, Git, GitHub, Docker, VS Code and Postman" />
 </p>
 
 ## 📊 GitHub Statistics
