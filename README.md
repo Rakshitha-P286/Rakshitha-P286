@@ -1,93 +1,99 @@
-# Hey there! 👋 I'm Rakshitha
+<!-- Profile README for Rakshitha-P286 -->
 
-### Aspiring AI Engineer | Python Developer | Open-Source Enthusiast
+<div align="center">
 
-I'm a Computer Science Engineering student passionate about building technology that solves real-world problems.
+# Hey, I'm Rakshitha P 👋
 
-I enjoy exploring Artificial Intelligence, developing software applications, and turning ideas into practical products.
+### Aspiring AI Engineer · Python Developer · Open-Source Enthusiast
 
-Currently focused on strengthening my programming fundamentals, building AI-powered applications, and contributing to open-source communities.
+Building practical software and exploring AI systems that solve real-world problems.
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-website-opal-five.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakshitha-p-reddy-b350b6333/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rakshitha-P286)
 
-### 🚀 What I'm Working On
-
-- 🤖 Exploring AI Engineering, Machine Learning and LLM applications.
-- 🐍 Strengthening Python and problem-solving skills.
-- 🧠 Learning RAG systems and AI agents.
-- ☁️ Exploring cloud computing and deployment.
-- 🌍 Preparing for open-source contributions and GSoC 2027.
-- 💡 Exploring entrepreneurial ideas and building practical products.
+</div>
 
 ---
 
-### 🛠️ Technologies I've Used
+## 👩‍💻 About Me
 
-**Programming & Web Fundamentals**
+- 🎓 Computer Science Engineering student at **Alliance University, India**.
+- 🤖 Exploring **AI Engineering, Machine Learning, LLM applications and Agentic AI**.
+- 🧠 Learning to design **RAG pipelines, AI agents and knowledge-based applications**.
+- 🐍 Building with **Python** and strengthening problem-solving fundamentals.
+- ☁️ Exploring cloud technologies and deploying applications.
+- 🌍 Preparing for **Google Summer of Code 2027** and meaningful open-source contributions.
+- 💡 Interested in startups, product development and technology with real-world impact.
 
-Python · JavaScript · SQL · HTML · CSS
+## 🚀 What I'm Building
 
-**Frameworks, Platforms & Data Tools**
+| Project | What it does |
+|---|---|
+| [🏥 HospiFinder AI](https://github.com/Rakshitha-P286/HospiFinder-AI-Emergency-AI-assistant) | Healthcare discovery and emergency-assistance application with hospital filtering and multilingual support. |
+| [📄 AI Resume Analyzer & Career Navigator](https://github.com/Rakshitha-P286/resumeanalyser) | Extracts resume skills and explores career matches using Python, Streamlit and Neo4j. |
+| [🌱 EcoTrack AI](https://github.com/Rakshitha-P286/EcoTrack-AI) | Sustainability-focused project exploring AI-assisted environmental tracking. |
+| [🛡️ PromptWars Fraud Shield](https://github.com/Rakshitha-P286/promptwars-fraud-shield) | Project exploring AI-assisted detection of suspicious and scam-like content. |
+| [💻 My Portfolio](https://github.com/Rakshitha-P286/My-portfolio-website) | My personal developer portfolio website. |
 
-Streamlit · Firebase · Neo4j
+## 🧰 Languages, Tools & Technologies
 
-**Cloud**
+**Languages**
 
-AWS
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,sql" alt="Python, Java, JavaScript, HTML, CSS and SQL" />
+</p>
 
-**Developer Tools**
+**Frameworks & Development**
 
-Git · GitHub
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask,firebase,streamlit" alt="React, Node.js, Express, Flask, Firebase and Streamlit" />
+</p>
+
+**Databases, Cloud & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,neo4j,aws,azure,gcp,vercel,git,github,docker,vscode,postman" alt="MySQL, MongoDB, Neo4j, AWS, Azure, Google Cloud, Vercel, Git, GitHub, Docker, VS Code and Postman" />
+</p>
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rakshitha-P286&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Rakshitha's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshitha-P286&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Rakshitha-P286&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 🌱 Open-Source Journey
+
+I'm working towards becoming a stronger open-source contributor.
+
+- Learning how to navigate and understand established codebases.
+- Practising Git, GitHub workflows and collaborative development.
+- Improving code quality, testing and documentation.
+- Preparing for **GSoC 2027**.
+
+## 🎯 My Approach
+
+> Learn continuously. Build consistently. Improve through feedback.
+
+I'm always interested in learning, collaborating and building useful products.
+
+## 🤝 Let's Connect
+
+- 🌐 **Portfolio:** [my-portfolio-website-opal-five.vercel.app](https://my-portfolio-website-opal-five.vercel.app/)
+- 💼 **LinkedIn:** [Rakshitha P Reddy](https://www.linkedin.com/in/rakshitha-p-reddy-b350b6333/)
+- 💻 **GitHub:** [@Rakshitha-P286](https://github.com/Rakshitha-P286)
 
 ---
 
-### 💻 Featured Projects
+<div align="center">
 
-**🏥 HospiFinder AI**
+![Profile views](https://komarev.com/ghpvc/?username=Rakshitha-P286&style=flat-square&color=6C63FF)
 
-A healthcare discovery and emergency assistance application.
+*Thanks for visiting my profile! ⭐ Feel free to explore my repositories.*
 
-- Hospital discovery and filtering.
-- Multilingual user experience.
-- Healthcare-focused assistance.
-
-[View Repository](https://github.com/Rakshitha-P286/HospiFinder-AI-Emergency-AI-assistant)
-
-**📄 AI Resume Analyzer & Career Navigator**
-
-A resume analysis and career exploration project using Python, Streamlit and Neo4j.
-
-- Resume skill extraction.
-- Career-role matching.
-- Knowledge graph exploration.
-
-[View Repository](https://github.com/Rakshitha-P286/resumeanalyser)
-
----
-
-### 🌱 Open Source Journey
-
-Currently preparing for **Google Summer of Code 2027**.
-
-My focus areas:
-
-- Understanding real-world codebases.
-- Learning collaborative development with Git and GitHub.
-- Writing clean, maintainable code.
-- Making meaningful open-source contributions.
-
----
-
-### 🎯 My Philosophy
-
-> Learn continuously. Build consistently. Solve meaningful problems.
-
-I'm always open to learning, collaborating, and building something impactful.
-
----
-
-### 📫 Connect With Me
-
-- 🌐 Portfolio: [My Portfolio](https://my-portfolio-website-opal-five.vercel.app/)
-- 💻 GitHub: [@Rakshitha-P286](https://github.com/Rakshitha-P286)
-- 💼 LinkedIn: [Rakshitha P Reddy](https://www.linkedin.com/in/rakshitha-p-reddy-b350b6333/)
+</div>
