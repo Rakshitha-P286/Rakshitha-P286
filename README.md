@@ -60,9 +60,6 @@ Building practical software and exploring AI systems that solve real-world probl
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rakshitha-P286&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Rakshitha's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakshitha-P286&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-
 <img width="70%" src="https://streak-stats.demolab.com?user=Rakshitha-P286&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
